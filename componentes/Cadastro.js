@@ -14,9 +14,9 @@ export default function Cadastro()
         }
         const copy = [...listaUsuarios, obj];
 
-        await AsyncStorage.setItem('Usuarios', JSON.stringify(copy));
+        await AsyncStorage.setItem('usuarios', JSON.stringify(copy));
         setListaUsuarios(copy);
-        alert('Cadastrei');
+        alert('Cadastrado');
     }
 
     return (
@@ -29,6 +29,7 @@ export default function Cadastro()
             <TextInput placeholder='Senha'
                 value={senhaUsuario}
                 onchangeText={setSenhaUsuario}
+                secureTextEntry
             ></TextInput>
 
             <Button title='Cadastrar' 
